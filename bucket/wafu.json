@@ -1,12 +1,12 @@
 {
-    "version": "0.8.0",
+    "version": "0.8.1",
     "description": "A keyboard-driven dual-pane file manager",
     "homepage": "https://github.com/iorate/wafu",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iorate/wafu/releases/download/v0.8.0/wafu-v0.8.0-windows-x64.zip",
-            "hash": "d33d2d1abde15a1fe58f2ea5fe2165b4cebb831e525091379f2a6ce1eabe4cc9"
+            "url": "https://github.com/iorate/wafu/releases/download/v0.8.1/wafu-v0.8.1-windows-x64.zip",
+            "hash": "b8cb1fdfdf3f672bf440e5ede22acdda2f59e2333d99264af0b29cad2f403a3a"
         }
     },
     "bin": "wafu.exe",
