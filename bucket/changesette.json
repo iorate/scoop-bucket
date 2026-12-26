@@ -1,12 +1,12 @@
 {
-    "version": "7.5.3",
+    "version": "7.5.4",
     "description": "A version and changelog manager using the changesets file format",
     "homepage": "https://github.com/iorate/changesette",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iorate/changesette/releases/download/v7.5.3/changesette-v7.5.3-x86_64-pc-windows-msvc.zip",
-            "hash": "453b683f5f5240c2d3055f7e708ea40904e0327f3249b8913a41bedd3ebe6fba"
+            "url": "https://github.com/iorate/changesette/releases/download/v7.5.4/changesette-v7.5.4-x86_64-pc-windows-msvc.zip",
+            "hash": "75dc5f338f7d3fb95e11216ac32dc6a123a083658e2444fcc081a6a1d9ba19e9"
         }
     },
     "bin": "changesette.exe"
